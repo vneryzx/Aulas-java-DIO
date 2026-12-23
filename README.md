@@ -53,13 +53,7 @@ java NomeDoArquivo
 
 ---
 
-## Progresso
 
-| Módulo | Status |
-|--------|--------|
-| Módulo 1 | Concluído |
-| Módulo 2 | Em andamento |
-| Módulo 3 | Em breve |
 
 ---
 
